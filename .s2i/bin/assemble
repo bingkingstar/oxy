@@ -4,11 +4,6 @@
 
 echo "Running default assemble script..."
 
-cp -Rf /tmp/src/*.html ./
-
-
-echo "image build date in $(date +%F)" > ./info.html
-echo "This is the application oxy. If you see this its working." >> ./info.html 
 
 
 # Source the default assemble from the builder image
