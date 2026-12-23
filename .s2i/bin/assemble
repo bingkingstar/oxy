@@ -4,7 +4,10 @@
 
 echo "Running default assemble script..."
 
+cp -Rf /tmp/src/*.html ./
 
+echo "This is the application oxy. If you see this its working." >./info.html
+echo "$(date +%F) Your info.html is working if you see this. " >>./info.html
 
 # Source the default assemble from the builder image
 if [ -f /usr/libexec/s2i/assemble ]; then
